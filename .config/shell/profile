@@ -76,4 +76,4 @@ export XDG_CURRENT_DESKTOP=dwl
 
 # Start DWL
 zsh --login -c "$HOME/.local/bin/wl-init.sh" &
-zsh --login -c "dwl -s 'dwlb -font \"monospace:size=16\" -ipc'"
+zsh --login -c "someblocks -p | dwl"
